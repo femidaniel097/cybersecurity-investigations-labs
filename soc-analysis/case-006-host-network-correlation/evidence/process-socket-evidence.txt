@@ -1,0 +1,22 @@
+===== COLLECTION TIME =====
+2026-12-07T22:56:57+01:00
+===== PROCESS ID =====
+9101
+===== NETWORK SOCKET =====
+0      0          10.0.2.15:55854 104.20.23.154:443  users:(("curl",pid=9101,fd=5)) timer:(keepalive,57sec,0) uid:1000 ino:48881 sk:c cgroup:/user.slice/user-1000.slice/user@1000.service/app.slice/vte-spawn-8b37288e-5dfe-4bcb-88a6-a36cfed0d589.scope <->
+===== PROCESS DETAILS =====
+    PID    PPID USER                      STARTED     ELAPSED COMMAND         COMMAND
+   9101    5188 dansom   Mon Dec  7 22:56:53 2026       00:03 curl            curl -4 --http1.1 --noproxy * --limit-rate 5 --max-time 120 -o /dev/null https://example.com/
+===== EXECUTABLE =====
+/usr/bin/curl
+===== FILE DESCRIPTORS =====
+total 0
+lrwx------  1 dansom dansom 64 Dec  7 22:56 0 -> /dev/pts/0
+lrwx------  1 dansom dansom 64 Dec  7 22:56 1 -> /dev/pts/0
+l-wx------  1 dansom dansom 64 Dec  7 22:56 2 -> /home/dansom/security-labs/day19-host-network-correlation/curl-transfer.log
+lrwx------  1 dansom dansom 64 Dec  7 22:56 3 -> anon_inode:[eventfd]
+lrwx------  1 dansom dansom 64 Dec  7 22:56 4 -> anon_inode:[eventfd]
+lrwx------+ 1 dansom dansom 64 Dec  7 22:56 5 -> socket:[48881]
+l-wx------  1 dansom dansom 64 Dec  7 22:56 6 -> /dev/null
+===== PROCESS ANCESTRY =====
+systemd(1)---systemd(1469)---gnome-shell(1893)---terminator(5136)---bash(5188)---curl(9101)

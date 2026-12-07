@@ -1,0 +1,18 @@
+2026-12-07T22:39:19+01:00
+dansom-VirtualBox
+dansom
+ 22:39:19 up 11 min,  1 user,  load average: 0.00, 1.27, 1.48
+===== ESTABLISHED TCP CONNECTIONS =====
+Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+===== LISTENING SOCKETS =====
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                   
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=18))
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=16))
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*    users:(("chronyd",pid=935,fd=4))         
+udp   UNCONN 0      0            0.0.0.0:5353      0.0.0.0:*    users:(("avahi-daemon",pid=778,fd=12))   
+udp   UNCONN 0      0              [::1]:323          [::]:*    users:(("chronyd",pid=935,fd=5))         
+udp   UNCONN 0      0               [::]:5353         [::]:*    users:(("avahi-daemon",pid=778,fd=13))   
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=17))
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=19))
+tcp   LISTEN 0      4096       127.0.0.1:631       0.0.0.0:*    users:(("cupsd",pid=1206,fd=7))          
+tcp   LISTEN 0      4096           [::1]:631          [::]:*    users:(("cupsd",pid=1206,fd=6))          
