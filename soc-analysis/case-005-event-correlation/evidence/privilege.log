@@ -1,0 +1,3 @@
+2026-12-06T15:02:10+01:00 admin S101 sudo cat /etc/shadow
+2026-12-06T15:03:20+01:00 student S102 sudo apt update
+2026-12-06T15:04:30+01:00 admin S101 sudo chmod 777 /etc/ssh/sshd_config

@@ -1,0 +1,12 @@
+2026-12-06T14:00:01Z | authentication.log | FAILED admin 192.168.1.50 -
+2026-12-06T14:00:05Z | authentication.log | FAILED admin 192.168.1.50 -
+2026-12-06T14:00:09Z | authentication.log | FAILED root 192.168.1.50 -
+2026-12-06T14:00:15Z | authentication.log | SUCCESS admin 192.168.1.50 S101
+2026-12-06T14:00:15Z | network.log | INBOUND 192.168.1.50 10.0.2.15 22 S101
+2026-12-06T14:01:00Z | authentication.log | SUCCESS student 192.168.1.20 S102
+2026-12-06T14:01:00Z | network.log | INBOUND 192.168.1.20 10.0.2.15 22 S102
+2026-12-06T14:02:10Z | privilege.log | admin S101 sudo cat /etc/shadow
+2026-12-06T14:03:20Z | privilege.log | student S102 sudo apt update
+2026-12-06T14:04:30Z | privilege.log | admin S101 sudo chmod 777 /etc/ssh/sshd_config
+2026-12-06T14:05:00Z | authentication.log | FAILED admin 192.168.1.30 -
+2026-12-06T14:06:00Z | network.log | OUTBOUND 10.0.2.15 203.0.113.50 443 S101
